@@ -4,3 +4,34 @@
 @media(max-width:650px){.bar,main,footer{width:93%}.bar{height:auto;flex-wrap:wrap;padding:12px 0 8px}.brand{font-size:21px}.brand svg{width:29px}nav{order:5;width:100%;margin:4px 0 0;justify-content:space-between}nav button{flex:1;justify-content:center;font-size:12px;padding:8px 3px}.wallet,.avatar{height:33px}.avatar{width:34px}main{padding-top:14px}.hero{height:310px}.hero-copy{left:6%;top:10%;max-width:70%}.hero h1{font-size:39px;max-width:240px;margin:18px 0 9px}.hero p{max-width:168px;font-size:12px;margin-bottom:13px}.hero-art{width:57%;height:64%;top:36%;right:-6%;z-index:-1}.hero>small{font-size:7px}.primary{padding:10px 13px}.drop:nth-child(n+4){display:none}.drop-title{min-width:90px;padding-right:8px;gap:4px}.drop-title strong{font-size:12px}.drop-title small{font-size:7px;letter-spacing:1px}.fire{font-size:23px}.drops{padding:9px 8px;margin:12px 0 24px}.drop{gap:2px}.drop .find{width:35px;height:38px}.drop b,.drop small{font-size:9px}.grid,.itemgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.casecard{padding:10px 9px 0}.stage{height:110px;margin:10px -4px 4px}.caption{align-items:flex-start;flex-wrap:wrap;padding:8px 0;gap:4px}.caption b{font-size:14px}.caption>span{font-size:10px;padding:3px 5px}.num{font-size:7px}.rar{font-size:8px;padding:3px 4px}h2{font-size:23px}.sorting select{font-size:10px}.filters{margin:12px 0;gap:5px}.filters button{padding:7px 8px;font-size:11px}.loot{gap:2px}dialog{padding:22px 14px}footer{gap:15px;font-size:10px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .hero-art{grid-template:minmax(0,1fr)/minmax(0,1fr)}.hero-art .crate{min-height:0;min-width:0}
+
+/* Deep-space atlas */
+:root{--violet:#b39aff;--glass:#15162b;--starlight:#e9e4ff}
+body{background:#090b18;isolation:isolate}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(180deg,#0b0c1c50,#0a0c1bd9 77%),url(assets/atlas.webp) center top/cover}
+header{background:#0e1020ee;border-color:#39374e}
+.brand span,.selected .icon{color:var(--violet)}
+.brand svg path:first-child{fill:#bda8ff}
+nav .selected,.filters .active{color:#d6c6ff;background:linear-gradient(125deg,#382c54,#24223c);border-color:#705991}
+.wallet,.avatar,.sorting select{background:#1b1b31;border-color:#393750}
+.hero{background:#14162d url(assets/horizon.webp) center/100% 100%;border-color:#514963;box-shadow:0 12px 40px #03030e45}
+.hero::before{background:linear-gradient(95deg,#0c102078,#0d112500 62%)}
+.hero-copy{top:18%}
+.hero h1{background:linear-gradient(105deg,#fff 10%,#efddff 50%,#b1b4ff);background-clip:text;color:transparent}
+.hero p{color:#d0d1e4}
+.tag{color:#e1cfff;border-color:#8473a680;background:#322847c9}
+.primary{color:#201331;background:linear-gradient(110deg,#ddc9ff,#b998fc 78%,#a78eec);box-shadow:inset 0 1px #eedfff,0 4px 20px #a772ff27}
+.hero-art{right:7%;width:37%;height:88%;top:3%}
+.hero-art .crate{transform:rotate(-10deg);filter:hue-rotate(var(--h)) drop-shadow(0 0 24px #bb96fd45) drop-shadow(0 20px 14px #06061691)}
+.hero>small{color:#d9c9ee}.dots .on:after{background:#d3afff}
+.drops{background:linear-gradient(112deg,#242039e8,#151628ec 55%,#191e32e8);border-color:#3a3750}
+.fire{color:#d7adff}.drop-title{border-color:#46405a}
+.catalog .heading h2{color:#f5f0ff}.filters button:not(.active){background:#151627d9;border-color:#38384b}
+.casecard{isolation:isolate;background:radial-gradient(ellipse at 57% 41%,color-mix(in srgb,var(--t) 22%,transparent),transparent 68%),linear-gradient(180deg,#191a32a6,#101222b0 58%,#121421 88%),url(assets/atlas.webp) 50% 30%/690px;border-color:color-mix(in srgb,var(--t) 23%,#1d2032)}
+.casecard:nth-child(3n){background-position:0 0,0 0,19% 73%}.casecard:nth-child(4n){background-position:0 0,0 0,83% 18%}
+.stage:before{inset:64% 6% 3%;border-color:color-mix(in srgb,var(--t) 40%,transparent);box-shadow:0 0 15px color-mix(in srgb,var(--t) 8%,transparent),inset 0 0 17px color-mix(in srgb,var(--t) 14%,transparent)}
+.caption>span{color:#ffe0ac;background:#4133446b;border-color:#675267}
+article,.empty{background:linear-gradient(125deg,#201e3bd6,#121629ec),url(assets/atlas.webp) center/cover;border-color:#3c3854}
+dialog{background:linear-gradient(125deg,#25203bb3,#141629ed 70%),url(assets/atlas.webp) center/cover;border-color:#645878}.loot>div,.secondary{background:#28273d;border-color:#464058}
+@media(min-width:651px) and (prefers-reduced-motion:no-preference){.hero-art{animation:drift 8s ease-in-out infinite alternate}@keyframes drift{to{transform:translateY(7px) rotate(1deg)}}}
+@media(max-width:650px){.hero-copy{top:11%}.hero-art{width:53%;height:61%;right:-2%;top:37%}.hero{background-size:auto 100%;background-position:65% center}}
